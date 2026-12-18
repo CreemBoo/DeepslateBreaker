@@ -1,0 +1,21 @@
+{
+	"schemaVersion": 1,
+	"id": "deepslate_fracture",
+	"version": "${version}",
+	"name": "Deepslate Breaker",
+	"description": "Lets players break reinforced deepslate with a sticky-piston version of the bedrock-breaking glitch, and makes it drop. Server-side only.",
+	"authors": [
+		"CreemBoo"
+	],
+	"license": "CC0-1.0",
+	"icon": "assets/deepslate_fracture/icon.png",
+	"environment": "*",
+	"mixins": [
+		"deepslate_fracture.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~26.3",
+		"java": ">=25"
+	}
+}
